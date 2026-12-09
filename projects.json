@@ -1,41 +1,62 @@
 {
     "Projects": [
-        {
-            "name": "Fragmented",
-            "type": "University Major Project",
-            "description": "A 3D puzzle game where players manipulate fragmented pieces to solve intricate puzzles and progress through a visually stunning world.",
-            "technologies": [
-                "Unity", 
-                "C#"],
-            "github": "https://github.com/Youssef-Waeil-Khairy/Fragmented",
-            "additional_links": [
-                {
-                    "label": "",
-                    "url": ""
-                }
-            ],
-            "images": [
-                {
-                    "path": "./images/fragmented/Recording_and_Playback.mp4",
-                    "text": "Showcase of the Echo Mina mechanic. It allows the player to record their actions and play them back to solve puzzles. |new line|When we start recording for Echo Mina, we take a 'snapshot' of the current state of the game world. This snapshot includes the positions and states of all relevant objects, as well as any other necessary information to accurately recreate the scene later. |new line|When we play back the recording, we use the stored snapshot to restore the game world to its previous state. We then replay the recorded actions, allowing the player to see their past actions unfold in real-time."
-                },
-                {
-                    "path": "",
-                    "text": "There are a few interactable mechanics in the game, such as levers, buttons, objects that can be picked up and dropped and pressure plates. These interactables can all be filtered to only work for seleccted interactors like Mina, Echo Mina and the interactables (moveable objects).|line|Here are some showcases of how these interactables work:"
-                },
-                {
-                    "path": "./images/fragmented/Lever.mp4",
-                    "text": "Showcase of how the lever interactable works."
-                },
-                {
-                    "path": "./images/fragmented/Movable_Object.mp4",
-                    "text": "Showcase of how the moveable object interactable works. these objects can be used to hold down pressure plates."
-                },
-                {
-                    "path": "./images/fragmented/PreasurePlate.mp4",
-                    "text": "Showcase of how the pressure plate interactable works. It activates when stepped on and stepped off of."
-                }
-            ]
-        }
+      {
+        "name": "Fragmented",
+        "type": "University Major Project",
+        "description": "A 3D puzzle game where players manipulate fragmented pieces to solve intricate puzzles and progress through a visually stunning world.",
+        "technologies": [
+          "Unity",
+          "C#"
+        ],
+        "github": "https://github.com/Youssef-Waeil-Khairy/Fragmented",
+        "additional_links": [
+          {
+            "label": "",
+            "url": ""
+          }
+        ],
+        "images": [
+          {
+            "path": "./images/fragmented/Recording_and_Playback.mp4",
+            "text": "Showcase of the Echo Mina mechanic. It allows the player to record their actions and play them back to solve puzzles. |new line|When we start recording for Echo Mina, we take a 'snapshot' of the current state of the game world. This snapshot includes the positions and states of all relevant objects, as well as any other necessary information to accurately recreate the scene later. |new line|When we play back the recording, we use the stored snapshot to restore the game world to its previous state. We then replay the recorded actions, allowing the player to see their past actions unfold in real-time."
+          },
+          {
+            "path": "",
+            "text": "There are a few interactable mechanics in the game, such as levers, buttons, objects that can be picked up and dropped and pressure plates. These interactables can all be filtered to only work for seleccted interactors like Mina, Echo Mina and the interactables (moveable objects).|line|Here are some showcases of how these interactables work:"
+          },
+          {
+            "path": "./images/fragmented/Lever.mp4",
+            "text": "Showcase of how the lever interactable works."
+          },
+          {
+            "path": "./images/fragmented/Movable_Object.mp4",
+            "text": "Showcase of how the moveable object interactable works. these objects can be used to hold down pressure plates."
+          },
+          {
+            "path": "./images/fragmented/PreasurePlate.mp4",
+            "text": "Showcase of how the pressure plate interactable works. It activates when stepped on and stepped off of."
+          }
+        ]
+      },
+      {
+        "name": "Warframe Trade Analyzer",
+        "type": "Personal Project",
+        "description": "This is a personal project that turned into a portfolio piece. This project is an application using C# REST APIs and ASP.NET to search the Warframe market for potentially profitable augment mods or primed parts. The project is still in development and will be updated and developed in my free time",
+        "technologies": [
+          "C#"
+        ],
+        "github": "https://github.com/JWGoedvolk/Warframe-Augment-Trader",
+        "additional_links": [
+          {
+            "label": "",
+            "url": ""
+          },
+          "images": [
+            {
+              "path": "./images/warframetrader/v1/v1.mp4",
+              "text": "Version 1 of the project. It will look for a .csv file and .json file on the user's desktop. The .json file contains all the tradeable items in the Warframe market, and the .csv file contains all the items to be searched for. After searching through all the items from the .csv file it displays the trading information in the console. The next steps are to implement it in ASP.NET and expanding the functionality of the analyzer system"
+            }
+        ]
+      }
     ]
 }
