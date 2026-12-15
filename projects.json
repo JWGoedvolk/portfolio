@@ -64,6 +64,10 @@
           {
             "path": "./images/warframetrader/v2/v1.0/v1.0.png",
             "text": "This marks the start of version 2 of the project. This version shows the start of implementing ASP.NET by spinning up a simple web server and doing a health check. Next is integrating the functionality of the console app in ASP with a pretty interface"
+          },
+          {
+            "path": "./images/warframetrader/v2/v1.1/v1.1.png",
+            "text": "The market client and item manager from the console app was moved to a class library and the web and console app projects now reference this core project. We then add the item manager and market client services to the ASP.NET application and added a map for getting the market data for items in the url (shown below). The next step would be to make the web page display the received data in a more user-friendly manner"
           }
         ]
       }
