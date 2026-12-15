@@ -54,8 +54,12 @@
         ],
         "images": [
           {
-            "path": "./images/warframetrader/v1/v1.mp4",
+            "path": "./images/warframetrader/v1/v1.0/v1.mp4",
             "text": "Version 1 of the project. It will look for a .csv file and .json file on the user's desktop. The .json file contains all the tradeable items in the Warframe market, and the .csv file contains all the items to be searched for. After searching through all the items from the .csv file it displays the trading information in the console. The next steps are to implement it in ASP.NET and expanding the functionality of the analyzer system"
+          },
+          {
+            "path": "./images/warframetrader/v1/v1.1/v1.1.png",
+            "text":  "The next iteration of the project was improving the logging of the console in preperation for the ASP.NET implementation. It uses the Microsoft.Extensions.Logging to format the logs for information, warnings, errors while keeping the marketing analysis output as Console.Writeline calls. One oher thing that was changed was allowing for the item database to be loaded from either the .json file or the Warframe Market API. The next step would be to implement the ASP.NET functionality"
           }
         ]
       }
