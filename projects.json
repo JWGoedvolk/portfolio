@@ -80,6 +80,14 @@
           {
             "path": "./images/warframetrader/v2/v1.2/v1.2_bulksearch.png",
             "text": "Not shown in the screenshot is the actual file browsing, but it is implemented. It checks that the uploaded file is a .csv and that it has a 'Name' header. It also does anti-forgery checks for X-CSRF tokens to allow for safer file uploading. Shown in the screenshot is the result of uploading a valid csv file, showing how many valid items were found and if there were any invalid items. The next step is to actually display the statistics of the searched item/s"
+          },
+          {
+            "path": "./images/warframetrader/v2/v1.3/v1.3_examplechart.png",
+            "text": "This shows how the data will be displayed for each item searched for. It would show a similar chart for buy orders if there are any"
+          },
+          {
+            "path": "./images/warframetrader/v2/v1.3/v1.3_multiplecharts.png",
+            "text": "This is what it would look like for bulk searching using .csv files. It would show a similar chart for buy orders if there are any"
           }
         ]
       }
