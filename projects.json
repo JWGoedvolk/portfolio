@@ -68,6 +68,18 @@
           {
             "path": "./images/warframetrader/v2/v1.1/v1.1.png",
             "text": "The market client and item manager from the console app was moved to a class library and the web and console app projects now reference this core project. We then add the item manager and market client services to the ASP.NET application and added a map for getting the market data for items in the url (shown below). The next step would be to make the web page display the received data in a more user-friendly manner"
+          },
+          {
+            "path": "./images/warframetrader/v2/v1.2/v1.2_staticpage.png",
+            "text": "There is now a very basic static page that gets served when initially visiting. It only includes a text input for quickly searching for a single item at a time or uploading a .csv file for bulk searching."
+          },
+          {
+            "path": "./images/warframetrader/v2/v1.2/v1.2_quicksearch.png",
+            "text": "The quick search bar will also show the suggestions for what the item name is once 2 or more letters are entered and the user waits for a moment (not shown in the screenshot). The screenshot shows the result of running a quick search with the result being displayed in a text at the bottom. It only confirms functionality of the funtion now"
+          },
+          {
+            "path": "./images/warframetrader/v2/v1.2/v1.2_bulksearch.png",
+            "text": "Not shown in the screenshot is the actual file browsing, but it is implemented. It checks that the uploaded file is a .csv and that it has a 'Name' header. It also does anti-forgery checks for X-CSRF tokens to allow for safer file uploading. Shown in the screenshot is the result of uploading a valid csv file, showing how many valid items were found and if there were any invalid items. The next step is to actually display the statistics of the searched item/s"
           }
         ]
       }
